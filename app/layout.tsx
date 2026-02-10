@@ -8,27 +8,23 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Arfan Shaikh | Head of Digital Marketing – Real Estate Europe',
+  title: 'Demi Elvire Rudolph | Head of Digital Marketing – Real Estate Europe',
   description: 'Scaling luxury property brands with performance marketing & digital strategy. Explore expertise in lead generation, brand positioning, and data-driven marketing.',
   generator: 'v0.app',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
+        url: '/favicon.png',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/icon-dark-32x32.png',
+        url: '/favicon.png',
         media: '(prefers-color-scheme: dark)',
       },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
     ],
-    apple: '/apple-icon.png',
+    apple: '/favicon.png',
   },
-}
+} 
 
 export default function RootLayout({
   children,
